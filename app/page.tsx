@@ -1213,6 +1213,7 @@ export default function Home() {
             openSymptomCheck={() => setSymptomModal(true)}
             openHardCheck={() => setHardModal(true)}
             medicines={medicines}
+            openMedicationCatalog={() => setAddingMedicine(true)}
             logs={rescueLogs}
             logMedication={logMedication}
             unlogMedication={unrecordMedication}
